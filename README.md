@@ -2,7 +2,7 @@
 
 SolarLab analyzes photovoltaic current density–voltage (J–V) sweeps, compares scan directions and tracks changes in performance over time. The included study contains 4,935 measurements across 35 sweeps, three perovskite cells and six dates.
 
-[Download the interactive report](https://github.com/dddinh19/applied-ml-portfolio/raw/refs/heads/main/SolarLab/reports/SolarLab.html) · [Review the 35 scans](reports/scans.csv) · [Compare scan pairs](reports/pairs.csv)
+[Download the interactive report](https://github.com/dddinh19/SolarLab/raw/refs/heads/main/reports/SolarLab.html) · [Review the 35 scans](reports/scans.csv) · [Compare scan pairs](reports/pairs.csv)
 
 Save the HTML file and open it in a browser. Select a point to examine its J–V curve, power curve, fit residuals and screening results. The report runs offline.
 
@@ -10,9 +10,10 @@ Save the HTML file and open it in a browser. Select a point to examine its J–V
 
 ## Reproduce the analysis
 
-From a checkout of this repository, use Python 3.11 for SolarLab. The example writes to a new directory so the bundled reference results remain unchanged.
+Use Python 3.11. If you already have a checkout, start in the repository root and skip the first two commands. The example writes to a new directory so the bundled reference results remain unchanged.
 
 ```sh
+git clone https://github.com/dddinh19/SolarLab.git
 cd SolarLab
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
